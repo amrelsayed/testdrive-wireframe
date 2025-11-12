@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking Confirmed - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container" style="padding-top: 60px">
+      <!-- Success Icon -->
+      <div style="text-align: center; margin-bottom: 32px">
+        <div
+          style="
+            width: 120px;
+            height: 120px;
+            background: var(--secondary-color);
+            border-radius: 60px;
+            margin: 0 auto 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 64px;
+          "
+        >
+          ✓
+        </div>
+        <h1
+          style="
+            font-size: 24px;
+            margin-bottom: 12px;
+            color: var(--secondary-color);
+          "
+        >
+          Booking Request Sent!
+        </h1>
+        <p class="text-secondary">
+          Your booking request has been sent to the car owner for approval.
+        </p>
+      </div>
+
+      <!-- Booking Details Card -->
+      <div class="card">
+        <div
+          style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-color);
+          "
+        >
+          <div
+            style="
+              width: 80px;
+              height: 80px;
+              background: var(--bg-gray);
+              border-radius: 8px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              font-size: 36px;
+            "
+          >
+            🚗
+          </div>
+          <div style="flex: 1">
+            <h3 style="font-size: 18px; margin-bottom: 4px">
+              Toyota Corolla 2020
+            </h3>
+            <p class="text-secondary" style="font-size: 14px">Ahmed Khan</p>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 12px">
+          <div
+            style="
+              font-size: 12px;
+              color: var(--text-secondary);
+              margin-bottom: 4px;
+            "
+          >
+            Status
+          </div>
+          <span class="badge badge-pending">⏳ Pending Approval</span>
+        </div>
+
+        <div style="margin-bottom: 12px">
+          <div
+            style="
+              font-size: 12px;
+              color: var(--text-secondary);
+              margin-bottom: 4px;
+            "
+          >
+            Date & Time
+          </div>
+          <div style="font-weight: 600">Nov 15, 2025 (Friday) • 9:00 AM</div>
+        </div>
+
+        <div style="margin-bottom: 12px">
+          <div
+            style="
+              font-size: 12px;
+              color: var(--text-secondary);
+              margin-bottom: 4px;
+            "
+          >
+            Location
+          </div>
+          <div style="font-weight: 600">📍 Dubai Marina, Dubai</div>
+        </div>
+
+        <div style="margin-bottom: 12px">
+          <div
+            style="
+              font-size: 12px;
+              color: var(--text-secondary);
+              margin-bottom: 4px;
+            "
+          >
+            Duration
+          </div>
+          <div style="font-weight: 600">~15 minutes</div>
+        </div>
+
+        <div>
+          <div
+            style="
+              font-size: 12px;
+              color: var(--text-secondary);
+              margin-bottom: 4px;
+            "
+          >
+            Total Amount
+          </div>
+          <div
+            style="
+              font-size: 24px;
+              font-weight: 700;
+              color: var(--primary-color);
+            "
+          >
+            $50
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Box -->
+      <div class="card" style="background: #eff6ff; border: 1px solid #bfdbfe">
+        <div style="display: flex; gap: 12px">
+          <div style="font-size: 24px">ℹ️</div>
+          <div>
+            <p
+              style="
+                font-size: 14px;
+                line-height: 1.6;
+                color: var(--text-primary);
+              "
+            >
+              The car owner will review your request and respond within 24
+              hours. You'll receive a notification once your booking is
+              approved.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="btn-group">
+        <a href="my-bookings.html" class="btn btn-primary">View My Bookings</a>
+        <a href="home.html" class="btn btn-outline">Back to Home</a>
+      </div>
+
+      <!-- Contact Owner -->
+      <div style="text-align: center; margin-top: 24px">
+        <p class="text-secondary" style="margin-bottom: 12px">
+          Have questions?
+        </p>
+        <a href="https://wa.me/1234567890" class="btn btn-secondary btn-small">
+          💬 Contact Owner
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item active">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+  </body>
+</html>

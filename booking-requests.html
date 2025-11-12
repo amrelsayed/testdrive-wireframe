@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking Requests - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <a href="my-cars.html" class="header-back">←</a>
+      <div class="header-title">Booking Requests</div>
+      <div style="width: 24px"></div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active" onclick="switchTab('pending')">Pending</button>
+      <button class="tab" onclick="switchTab('approved')">Approved</button>
+      <button class="tab" onclick="switchTab('history')">History</button>
+    </div>
+
+    <!-- Pending Requests -->
+    <div id="pending" class="tab-content active">
+      <div class="container">
+        <!-- Request 1 -->
+        <div class="booking-card">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 12px;
+            "
+          >
+            <div>
+              <h4 style="font-size: 16px; margin-bottom: 4px">John Smith</h4>
+              <p class="text-secondary" style="font-size: 13px">
+                Requested 2 hours ago
+              </p>
+            </div>
+            <span class="badge badge-pending">New</span>
+          </div>
+
+          <div
+            class="booking-car"
+            style="
+              margin-bottom: 12px;
+              padding-bottom: 12px;
+              border-bottom: 1px solid var(--border-color);
+            "
+          >
+            <div class="booking-img">🚗</div>
+            <div class="booking-info">
+              <h4>Toyota Corolla 2020</h4>
+              <p class="booking-time">Nov 16, 2025 • 10:00 AM - 12:00 PM</p>
+            </div>
+          </div>
+
+          <div
+            style="
+              background: var(--bg-gray);
+              padding: 12px;
+              border-radius: 8px;
+              margin-bottom: 12px;
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 8px;
+              "
+            >
+              <span class="text-secondary" style="font-size: 14px"
+                >Duration:</span
+              >
+              <span style="font-weight: 600; font-size: 14px">2 hours</span>
+            </div>
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Amount:</span
+              >
+              <span
+                style="
+                  font-weight: 700;
+                  color: var(--primary-color);
+                  font-size: 16px;
+                "
+                >$50</span
+              >
+            </div>
+          </div>
+
+          <div
+            style="
+              background: #fef3c7;
+              padding: 12px;
+              border-radius: 8px;
+              margin-bottom: 12px;
+            "
+          >
+            <div style="font-size: 12px; font-weight: 600; margin-bottom: 4px">
+              Customer Notes:
+            </div>
+            <p style="font-size: 13px">
+              Hi! I'm interested in buying a Corolla. Would love to test drive
+              yours before making a decision.
+            </p>
+          </div>
+
+          <div class="btn-group">
+            <button class="btn btn-success" onclick="approveBooking(this)">
+              ✓ Approve
+            </button>
+            <button class="btn btn-danger" onclick="declineBooking(this)">
+              ✗ Decline
+            </button>
+          </div>
+          <button class="btn btn-outline btn-small mt-8" style="width: 100%">
+            💬 Contact Customer
+          </button>
+        </div>
+
+        <!-- Request 2 -->
+        <div class="booking-card">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 12px;
+            "
+          >
+            <div>
+              <h4 style="font-size: 16px; margin-bottom: 4px">Sarah Ahmed</h4>
+              <p class="text-secondary" style="font-size: 13px">
+                Requested 5 hours ago
+              </p>
+            </div>
+            <span class="badge badge-pending">New</span>
+          </div>
+
+          <div
+            class="booking-car"
+            style="
+              margin-bottom: 12px;
+              padding-bottom: 12px;
+              border-bottom: 1px solid var(--border-color);
+            "
+          >
+            <div class="booking-img">🚙</div>
+            <div class="booking-info">
+              <h4>Honda Civic 2019</h4>
+              <p class="booking-time">Nov 18, 2025 • 3:00 PM - 4:00 PM</p>
+            </div>
+          </div>
+
+          <div
+            style="
+              background: var(--bg-gray);
+              padding: 12px;
+              border-radius: 8px;
+              margin-bottom: 12px;
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 8px;
+              "
+            >
+              <span class="text-secondary" style="font-size: 14px"
+                >Duration:</span
+              >
+              <span style="font-weight: 600; font-size: 14px">1 hour</span>
+            </div>
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Amount:</span
+              >
+              <span
+                style="
+                  font-weight: 700;
+                  color: var(--primary-color);
+                  font-size: 16px;
+                "
+                >$30</span
+              >
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <button class="btn btn-success" onclick="approveBooking(this)">
+              ✓ Approve
+            </button>
+            <button class="btn btn-danger" onclick="declineBooking(this)">
+              ✗ Decline
+            </button>
+          </div>
+          <button class="btn btn-outline btn-small mt-8" style="width: 100%">
+            💬 Contact Customer
+          </button>
+        </div>
+
+        <!-- Request 3 -->
+        <div class="booking-card">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 12px;
+            "
+          >
+            <div>
+              <h4 style="font-size: 16px; margin-bottom: 4px">Mike Johnson</h4>
+              <p class="text-secondary" style="font-size: 13px">
+                Requested 1 day ago
+              </p>
+            </div>
+            <span class="badge badge-pending">New</span>
+          </div>
+
+          <div
+            class="booking-car"
+            style="
+              margin-bottom: 12px;
+              padding-bottom: 12px;
+              border-bottom: 1px solid var(--border-color);
+            "
+          >
+            <div class="booking-img">🚗</div>
+            <div class="booking-info">
+              <h4>Toyota Corolla 2020</h4>
+              <p class="booking-time">Nov 20, 2025 • 9:00 AM - 12:00 PM</p>
+            </div>
+          </div>
+
+          <div
+            style="
+              background: var(--bg-gray);
+              padding: 12px;
+              border-radius: 8px;
+              margin-bottom: 12px;
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 8px;
+              "
+            >
+              <span class="text-secondary" style="font-size: 14px"
+                >Duration:</span
+              >
+              <span style="font-weight: 600; font-size: 14px">3 hours</span>
+            </div>
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Amount:</span
+              >
+              <span
+                style="
+                  font-weight: 700;
+                  color: var(--primary-color);
+                  font-size: 16px;
+                "
+                >$75</span
+              >
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <button class="btn btn-success" onclick="approveBooking(this)">
+              ✓ Approve
+            </button>
+            <button class="btn btn-danger" onclick="declineBooking(this)">
+              ✗ Decline
+            </button>
+          </div>
+          <button class="btn btn-outline btn-small mt-8" style="width: 100%">
+            💬 Contact Customer
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Approved Tab -->
+    <div id="approved" class="tab-content">
+      <div class="container">
+        <!-- Approved Booking -->
+        <div class="booking-card">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 12px;
+            "
+          >
+            <div>
+              <h4 style="font-size: 16px; margin-bottom: 4px">Emma Wilson</h4>
+              <p class="text-secondary" style="font-size: 13px">
+                Approved yesterday
+              </p>
+            </div>
+            <span class="badge badge-approved">Approved</span>
+          </div>
+
+          <div
+            class="booking-car"
+            style="
+              margin-bottom: 12px;
+              padding-bottom: 12px;
+              border-bottom: 1px solid var(--border-color);
+            "
+          >
+            <div class="booking-img">🚙</div>
+            <div class="booking-info">
+              <h4>Honda Civic 2019</h4>
+              <p class="booking-time">Nov 15, 2025 • 2:00 PM - 4:00 PM</p>
+            </div>
+          </div>
+
+          <div
+            style="
+              background: var(--bg-gray);
+              padding: 12px;
+              border-radius: 8px;
+              margin-bottom: 12px;
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 8px;
+              "
+            >
+              <span class="text-secondary" style="font-size: 14px"
+                >Duration:</span
+              >
+              <span style="font-weight: 600; font-size: 14px">2 hours</span>
+            </div>
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Amount:</span
+              >
+              <span
+                style="
+                  font-weight: 700;
+                  color: var(--secondary-color);
+                  font-size: 16px;
+                "
+                >$60</span
+              >
+            </div>
+          </div>
+
+          <div class="booking-actions">
+            <button class="btn btn-primary btn-small">📍 Share Location</button>
+            <button class="btn btn-secondary btn-small">💬 Contact</button>
+          </div>
+        </div>
+
+        <!-- Another Approved -->
+        <div class="booking-card">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 12px;
+            "
+          >
+            <div>
+              <h4 style="font-size: 16px; margin-bottom: 4px">Alex Brown</h4>
+              <p class="text-secondary" style="font-size: 13px">
+                Approved 2 days ago
+              </p>
+            </div>
+            <span class="badge badge-approved">Approved</span>
+          </div>
+
+          <div
+            class="booking-car"
+            style="
+              margin-bottom: 12px;
+              padding-bottom: 12px;
+              border-bottom: 1px solid var(--border-color);
+            "
+          >
+            <div class="booking-img">🚗</div>
+            <div class="booking-info">
+              <h4>Toyota Corolla 2020</h4>
+              <p class="booking-time">Nov 17, 2025 • 11:00 AM - 1:00 PM</p>
+            </div>
+          </div>
+
+          <div
+            style="
+              background: var(--bg-gray);
+              padding: 12px;
+              border-radius: 8px;
+              margin-bottom: 12px;
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 8px;
+              "
+            >
+              <span class="text-secondary" style="font-size: 14px"
+                >Duration:</span
+              >
+              <span style="font-weight: 600; font-size: 14px">2 hours</span>
+            </div>
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Amount:</span
+              >
+              <span
+                style="
+                  font-weight: 700;
+                  color: var(--secondary-color);
+                  font-size: 16px;
+                "
+                >$50</span
+              >
+            </div>
+          </div>
+
+          <div class="booking-actions">
+            <button class="btn btn-primary btn-small">📍 Share Location</button>
+            <button class="btn btn-secondary btn-small">💬 Contact</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- History Tab -->
+    <div id="history" class="tab-content">
+      <div class="container">
+        <!-- Completed -->
+        <div class="booking-card">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 12px;
+            "
+          >
+            <div>
+              <h4 style="font-size: 16px; margin-bottom: 4px">David Lee</h4>
+              <p class="text-secondary" style="font-size: 13px">
+                Completed Nov 5, 2025
+              </p>
+            </div>
+            <span class="badge badge-completed">Completed</span>
+          </div>
+
+          <div
+            class="booking-car"
+            style="
+              margin-bottom: 12px;
+              padding-bottom: 12px;
+              border-bottom: 1px solid var(--border-color);
+            "
+          >
+            <div class="booking-img">🚗</div>
+            <div class="booking-info">
+              <h4>Toyota Corolla 2020</h4>
+              <p class="booking-time">Duration: 1 hour</p>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+            "
+          >
+            <div>
+              <div class="text-secondary" style="font-size: 13px">Earned</div>
+              <div
+                style="
+                  font-weight: 700;
+                  color: var(--secondary-color);
+                  font-size: 18px;
+                "
+              >
+                $25
+              </div>
+            </div>
+            <div style="text-align: right">
+              <div class="car-card-rating">⭐ 5.0</div>
+              <div class="text-secondary" style="font-size: 12px">
+                Customer rating
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Declined -->
+        <div class="booking-card">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 12px;
+            "
+          >
+            <div>
+              <h4 style="font-size: 16px; margin-bottom: 4px">Lisa Garcia</h4>
+              <p class="text-secondary" style="font-size: 13px">
+                Declined Nov 3, 2025
+              </p>
+            </div>
+            <span class="badge badge-declined">Declined</span>
+          </div>
+
+          <div class="booking-car">
+            <div class="booking-img">🚙</div>
+            <div class="booking-info">
+              <h4>Honda Civic 2019</h4>
+              <p class="booking-time">Requested: Nov 10, 2025</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item active">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+
+    <script>
+      function switchTab(tabName) {
+        document.querySelectorAll(".tab-content").forEach((content) => {
+          content.classList.remove("active");
+        });
+
+        document.querySelectorAll(".tab").forEach((tab) => {
+          tab.classList.remove("active");
+        });
+
+        document.getElementById(tabName).classList.add("active");
+        event.target.classList.add("active");
+      }
+
+      function approveBooking(button) {
+        const card = button.closest(".booking-card");
+        const badge = card.querySelector(".badge");
+        badge.className = "badge badge-approved";
+        badge.textContent = "✓ Approved";
+
+        const btnGroup = button.parentElement;
+        btnGroup.innerHTML =
+          '<button class="btn btn-primary btn-small">📍 Share Location</button><button class="btn btn-secondary btn-small">💬 Contact</button>';
+
+        showToast("Booking approved successfully!");
+      }
+
+      function declineBooking(button) {
+        const card = button.closest(".booking-card");
+        card.style.opacity = "0.5";
+
+        const badge = card.querySelector(".badge");
+        badge.className = "badge badge-declined";
+        badge.textContent = "Declined";
+
+        const btnGroup = button.parentElement;
+        btnGroup.innerHTML =
+          '<div class="text-secondary" style="text-align: center; padding: 8px;">Booking declined</div>';
+
+        showToast("Booking declined");
+      }
+
+      function showToast(message) {
+        // Simple toast notification (would be implemented with proper styling)
+        alert(message);
+      }
+    </script>
+  </body>
+</html>

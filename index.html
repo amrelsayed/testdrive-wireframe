@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Drive Marketplace - Wireframe Navigation</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .nav-section {
+        margin-bottom: 32px;
+      }
+      .nav-section h2 {
+        font-size: 18px;
+        margin-bottom: 16px;
+        color: var(--primary-color);
+        border-bottom: 2px solid var(--primary-color);
+        padding-bottom: 8px;
+      }
+      .nav-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .nav-link {
+        display: block;
+        padding: 16px;
+        background: var(--white);
+        border-radius: 8px;
+        text-decoration: none;
+        color: var(--text-primary);
+        box-shadow: var(--shadow);
+        transition: all 0.2s;
+      }
+      .nav-link:hover {
+        box-shadow: var(--shadow-md);
+        transform: translateY(-2px);
+      }
+      .nav-link-title {
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+      .nav-link-desc {
+        font-size: 13px;
+        color: var(--text-secondary);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-title">Test Drive Wireframes</div>
+    </div>
+
+    <div class="container">
+      <div
+        style="
+          background: linear-gradient(
+            135deg,
+            var(--primary-color),
+            var(--primary-dark)
+          );
+          color: white;
+          padding: 24px;
+          border-radius: 12px;
+          margin-bottom: 32px;
+          text-align: center;
+        "
+      >
+        <div style="font-size: 48px; margin-bottom: 12px">🚗</div>
+        <h1 style="font-size: 24px; margin-bottom: 8px">
+          Test Drive Marketplace
+        </h1>
+        <p style="font-size: 14px; opacity: 0.9">
+          Mobile App Wireframe Navigation
+        </p>
+      </div>
+
+      <!-- Authentication Flow -->
+      <div class="nav-section">
+        <h2>🔐 1. Authentication Flow</h2>
+        <div class="nav-grid">
+          <a href="splash.html" class="nav-link">
+            <div class="nav-link-title">1.1 Splash / Welcome</div>
+            <div class="nav-link-desc">
+              App logo, tagline, and get started button
+            </div>
+          </a>
+          <a href="login.html" class="nav-link">
+            <div class="nav-link-title">1.2 Login</div>
+            <div class="nav-link-desc">
+              Email/phone login with social auth options
+            </div>
+          </a>
+          <a href="signup.html" class="nav-link">
+            <div class="nav-link-title">1.3 Sign Up</div>
+            <div class="nav-link-desc">
+              Registration with role selection (Buyer/Owner)
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Buyer Journey -->
+      <div class="nav-section">
+        <h2>🏠 2. Buyer Journey</h2>
+        <div class="nav-grid">
+          <a href="home.html" class="nav-link">
+            <div class="nav-link-title">2.1 Home / Explore</div>
+            <div class="nav-link-desc">
+              Search, filter, and browse available cars
+            </div>
+          </a>
+          <a href="car-details.html" class="nav-link">
+            <div class="nav-link-title">2.2 Car Details</div>
+            <div class="nav-link-desc">
+              Car specs, images, owner info, and booking button
+            </div>
+          </a>
+          <a href="booking.html" class="nav-link">
+            <div class="nav-link-title">2.3 Booking Screen</div>
+            <div class="nav-link-desc">
+              Date, time selection, and booking confirmation
+            </div>
+          </a>
+          <a href="booking-confirmation.html" class="nav-link">
+            <div class="nav-link-title">2.4 Booking Confirmation</div>
+            <div class="nav-link-desc">Success message and booking details</div>
+          </a>
+          <a href="my-bookings.html" class="nav-link">
+            <div class="nav-link-title">2.5 My Bookings</div>
+            <div class="nav-link-desc">
+              Upcoming and past bookings with status
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Owner Journey -->
+      <div class="nav-section">
+        <h2>🚗 3. Owner Journey</h2>
+        <div class="nav-grid">
+          <a href="my-cars.html" class="nav-link">
+            <div class="nav-link-title">3.1 My Cars</div>
+            <div class="nav-link-desc">
+              List of owned cars with stats and management
+            </div>
+          </a>
+          <a href="add-car.html" class="nav-link">
+            <div class="nav-link-title">3.2 Add Car Form</div>
+            <div class="nav-link-desc">
+              Upload photos, specs, pricing, and availability
+            </div>
+          </a>
+          <a href="booking-requests.html" class="nav-link">
+            <div class="nav-link-title">3.3 Booking Requests</div>
+            <div class="nav-link-desc">
+              Pending, approved, and historical booking requests
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile & Settings -->
+      <div class="nav-section">
+        <h2>👤 4. Profile & Settings</h2>
+        <div class="nav-grid">
+          <a href="profile.html" class="nav-link">
+            <div class="nav-link-title">4.1 Profile</div>
+            <div class="nav-link-desc">
+              User info, stats, and menu navigation
+            </div>
+          </a>
+          <a href="settings.html" class="nav-link">
+            <div class="nav-link-title">4.2 Settings</div>
+            <div class="nav-link-desc">
+              Notifications, preferences, privacy, and support
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Empty & Error States -->
+      <div class="nav-section">
+        <h2>⚠️ 5. Empty & Error States</h2>
+        <div class="nav-grid">
+          <a href="empty-search.html" class="nav-link">
+            <div class="nav-link-title">5.1 No Search Results</div>
+            <div class="nav-link-desc">
+              Empty state when no cars match search
+            </div>
+          </a>
+          <a href="empty-bookings.html" class="nav-link">
+            <div class="nav-link-title">5.2 No Bookings</div>
+            <div class="nav-link-desc">
+              Empty state for users with no bookings
+            </div>
+          </a>
+          <a href="empty-cars.html" class="nav-link">
+            <div class="nav-link-title">5.3 No Cars Listed</div>
+            <div class="nav-link-desc">
+              Empty state for owners with no listings
+            </div>
+          </a>
+          <a href="error-network.html" class="nav-link">
+            <div class="nav-link-title">5.4 Network Error</div>
+            <div class="nav-link-desc">Error state for connection issues</div>
+          </a>
+          <a href="loading.html" class="nav-link">
+            <div class="nav-link-title">5.5 Loading State</div>
+            <div class="nav-link-desc">
+              Loading spinner with skeleton placeholders
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Info Box -->
+      <div
+        class="card"
+        style="background: #eff6ff; border: 1px solid #bfdbfe; margin-top: 32px"
+      >
+        <h3 style="margin-bottom: 12px; font-size: 16px">📝 Notes</h3>
+        <ul
+          style="
+            list-style: none;
+            padding: 0;
+            font-size: 14px;
+            line-height: 1.8;
+            color: var(--text-primary);
+          "
+        >
+          <li>✓ All screens are mobile-first responsive design</li>
+          <li>✓ Navigation works without any backend functionality</li>
+          <li>✓ Bottom navigation bar on all main screens</li>
+          <li>✓ Consistent UI components and styling</li>
+          <li>✓ Emoji icons used as placeholders for images</li>
+        </ul>
+      </div>
+
+      <div style="text-align: center; margin: 40px 0; padding-bottom: 20px">
+        <p class="text-secondary" style="font-size: 14px">
+          🚀 Test Drive Marketplace MVP Wireframes<br />
+          <small>Created with HTML & CSS</small>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Cars - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-title">My Cars</div>
+      <a href="add-car.html" class="header-action">+ Add</a>
+    </div>
+
+    <div class="container">
+      <!-- Active Car 1 -->
+      <div class="car-card">
+        <div class="car-card-img">🚗</div>
+        <div class="car-card-content">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 8px;
+            "
+          >
+            <div class="car-card-title">Toyota Corolla 2020</div>
+            <span class="badge badge-active">Active</span>
+          </div>
+          <div class="car-card-details">
+            Automatic • Gasoline • White<br />
+            📍 Dubai Marina
+          </div>
+          <div class="car-card-footer" style="margin-top: 12px">
+            <div class="car-card-price">$50</div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              👁️ 234 views • 🔖 12 bookings
+            </div>
+          </div>
+          <div class="btn-group" style="margin-top: 12px">
+            <button class="btn btn-outline btn-small">Edit</button>
+            <button class="btn btn-secondary btn-small">View</button>
+            <button class="btn btn-outline btn-small">Deactivate</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Car 2 -->
+      <div class="car-card">
+        <div class="car-card-img">🚙</div>
+        <div class="car-card-content">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 8px;
+            "
+          >
+            <div class="car-card-title">Honda Civic 2019</div>
+            <span class="badge badge-active">Active</span>
+          </div>
+          <div class="car-card-details">
+            Manual • Gasoline • Black<br />
+            📍 Business Bay
+          </div>
+          <div class="car-card-footer" style="margin-top: 12px">
+            <div class="car-card-price">$60</div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              👁️ 189 views • 🔖 8 bookings
+            </div>
+          </div>
+          <div class="btn-group" style="margin-top: 12px">
+            <button class="btn btn-outline btn-small">Edit</button>
+            <button class="btn btn-secondary btn-small">View</button>
+            <button class="btn btn-outline btn-small">Deactivate</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inactive Car -->
+      <div class="car-card" style="opacity: 0.6">
+        <div class="car-card-img">🏎️</div>
+        <div class="car-card-content">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: start;
+              margin-bottom: 8px;
+            "
+          >
+            <div class="car-card-title">Nissan Altima 2018</div>
+            <span class="badge badge-inactive">Inactive</span>
+          </div>
+          <div class="car-card-details">
+            Automatic • Gasoline • Silver<br />
+            📍 JLT
+          </div>
+          <div class="car-card-footer" style="margin-top: 12px">
+            <div class="car-card-price">$22/hr</div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              👁️ 67 views • 🔖 3 bookings
+            </div>
+          </div>
+          <div class="btn-group" style="margin-top: 12px">
+            <button class="btn btn-outline btn-small">Edit</button>
+            <button class="btn btn-success btn-small">Activate</button>
+            <button class="btn btn-danger btn-small">Delete</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add Car CTA -->
+      <div
+        class="card"
+        style="
+          text-align: center;
+          margin-top: 32px;
+          background: linear-gradient(135deg, #eff6ff, #dbeafe);
+          border: 2px dashed var(--primary-color);
+        "
+      >
+        <div style="font-size: 48px; margin-bottom: 12px">🚗</div>
+        <h3 style="margin-bottom: 8px">List Another Car</h3>
+        <p class="text-secondary" style="margin-bottom: 16px; font-size: 14px">
+          Add more cars to increase your earning potential
+        </p>
+        <a href="add-car.html" class="btn btn-primary btn-small"
+          >+ Add New Car</a
+        >
+      </div>
+
+      <!-- Stats Card -->
+      <div class="card" style="margin-top: 16px">
+        <h3 style="margin-bottom: 16px; font-size: 16px">📊 Your Statistics</h3>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px">
+          <div style="text-align: center">
+            <div
+              style="
+                font-size: 28px;
+                font-weight: 700;
+                color: var(--primary-color);
+              "
+            >
+              3
+            </div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              Active Listings
+            </div>
+          </div>
+          <div style="text-align: center">
+            <div
+              style="
+                font-size: 28px;
+                font-weight: 700;
+                color: var(--secondary-color);
+              "
+            >
+              23
+            </div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              Total Bookings
+            </div>
+          </div>
+          <div style="text-align: center">
+            <div
+              style="
+                font-size: 28px;
+                font-weight: 700;
+                color: var(--warning-color);
+              "
+            >
+              4.8⭐
+            </div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              Avg Rating
+            </div>
+          </div>
+          <div style="text-align: center">
+            <div
+              style="
+                font-size: 28px;
+                font-weight: 700;
+                color: var(--primary-color);
+              "
+            >
+              $1,340
+            </div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              Total Earned
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item active">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+  </body>
+</html>

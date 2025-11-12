@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <a href="login.html" class="header-back">←</a>
+      <div class="header-title">Create Account</div>
+      <div style="width: 24px"></div>
+    </div>
+
+    <div class="container">
+      <form>
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-input" placeholder="Enter your name" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input
+            type="email"
+            class="form-input"
+            placeholder="Enter your email"
+          />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Phone Number</label>
+          <input
+            type="tel"
+            class="form-input"
+            placeholder="Enter your phone number"
+          />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input
+            type="password"
+            class="form-input"
+            placeholder="Create a password"
+          />
+          <p class="form-hint">Minimum 8 characters</p>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">I want to:</label>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" name="role" value="buyer" checked />
+              <div>
+                <div style="font-weight: 600; margin-bottom: 4px">
+                  Book test drives
+                </div>
+                <div style="font-size: 13px; color: var(--text-secondary)">
+                  Find and test drive cars in your area
+                </div>
+              </div>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="role" value="owner" />
+              <div>
+                <div style="font-weight: 600; margin-bottom: 4px">
+                  List my car
+                </div>
+                <div style="font-size: 13px; color: var(--text-secondary)">
+                  Offer my car for test drives and earn money
+                </div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="btn btn-primary mt-24"
+          onclick="handleSignup()"
+        >
+          Create Account
+        </button>
+
+        <p class="text-center mt-24 text-secondary">
+          Already have an account?
+          <a href="login.html" class="link">Login</a>
+        </p>
+      </form>
+    </div>
+
+    <script>
+      function handleSignup() {
+        const role = document.querySelector('input[name="role"]:checked').value;
+        if (role === "owner") {
+          window.location.href = "add-car.html";
+        } else {
+          window.location.href = "home.html";
+        }
+      }
+    </script>
+  </body>
+</html>

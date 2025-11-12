@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>No Cars - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-title">My Cars</div>
+      <a href="add-car.html" class="header-action">+ Add</a>
+    </div>
+
+    <div class="container">
+      <!-- Empty State -->
+      <div class="empty-state">
+        <div class="empty-icon">🚗</div>
+        <div class="empty-title">No Cars Listed</div>
+        <p class="empty-text">
+          You haven't listed any cars yet.<br />
+          Start earning by listing your car for test drives!
+        </p>
+        <a href="add-car.html" class="btn btn-primary btn-small"
+          >+ List Your First Car</a
+        >
+      </div>
+
+      <!-- Benefits Card -->
+      <div
+        class="card"
+        style="
+          background: linear-gradient(135deg, #eff6ff, #dbeafe);
+          margin-top: 32px;
+        "
+      >
+        <h3 style="margin-bottom: 16px; font-size: 16px">
+          💰 Why List Your Car?
+        </h3>
+        <ul style="list-style: none; padding: 0">
+          <li style="margin-bottom: 12px; display: flex; gap: 12px">
+            <span>✓</span>
+            <span>Earn extra income from your idle car</span>
+          </li>
+          <li style="margin-bottom: 12px; display: flex; gap: 12px">
+            <span>✓</span>
+            <span>Set your own pricing and availability</span>
+          </li>
+          <li style="margin-bottom: 12px; display: flex; gap: 12px">
+            <span>✓</span>
+            <span>Meet car enthusiasts in your area</span>
+          </li>
+          <li style="display: flex; gap: 12px">
+            <span>✓</span>
+            <span>Full insurance coverage included</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item active">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+  </body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-title">Test Drive</div>
+    </div>
+
+    <div class="container">
+      <!-- Loading State -->
+      <div class="loading">
+        <div class="spinner"></div>
+        <p>Loading cars...</p>
+      </div>
+
+      <!-- Skeleton Cards (Loading Placeholders) -->
+      <div class="card" style="margin-bottom: 16px">
+        <div style="display: flex; gap: 16px">
+          <div
+            style="
+              width: 120px;
+              height: 120px;
+              background: var(--bg-gray);
+              border-radius: 8px;
+              animation: pulse 1.5s infinite;
+            "
+          ></div>
+          <div style="flex: 1">
+            <div
+              style="
+                height: 20px;
+                background: var(--bg-gray);
+                border-radius: 4px;
+                margin-bottom: 12px;
+                width: 70%;
+                animation: pulse 1.5s infinite;
+              "
+            ></div>
+            <div
+              style="
+                height: 16px;
+                background: var(--bg-gray);
+                border-radius: 4px;
+                margin-bottom: 8px;
+                width: 90%;
+                animation: pulse 1.5s infinite;
+              "
+            ></div>
+            <div
+              style="
+                height: 16px;
+                background: var(--bg-gray);
+                border-radius: 4px;
+                width: 60%;
+                animation: pulse 1.5s infinite;
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom: 16px">
+        <div style="display: flex; gap: 16px">
+          <div
+            style="
+              width: 120px;
+              height: 120px;
+              background: var(--bg-gray);
+              border-radius: 8px;
+              animation: pulse 1.5s infinite;
+            "
+          ></div>
+          <div style="flex: 1">
+            <div
+              style="
+                height: 20px;
+                background: var(--bg-gray);
+                border-radius: 4px;
+                margin-bottom: 12px;
+                width: 70%;
+                animation: pulse 1.5s infinite;
+              "
+            ></div>
+            <div
+              style="
+                height: 16px;
+                background: var(--bg-gray);
+                border-radius: 4px;
+                margin-bottom: 8px;
+                width: 90%;
+                animation: pulse 1.5s infinite;
+              "
+            ></div>
+            <div
+              style="
+                height: 16px;
+                background: var(--bg-gray);
+                border-radius: 4px;
+                width: 60%;
+                animation: pulse 1.5s infinite;
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display: flex; gap: 16px">
+          <div
+            style="
+              width: 120px;
+              height: 120px;
+              background: var(--bg-gray);
+              border-radius: 8px;
+              animation: pulse 1.5s infinite;
+            "
+          ></div>
+          <div style="flex: 1">
+            <div
+              style="
+                height: 20px;
+                background: var(--bg-gray);
+                border-radius: 4px;
+                margin-bottom: 12px;
+                width: 70%;
+                animation: pulse 1.5s infinite;
+              "
+            ></div>
+            <div
+              style="
+                height: 16px;
+                background: var(--bg-gray);
+                border-radius: 4px;
+                margin-bottom: 8px;
+                width: 90%;
+                animation: pulse 1.5s infinite;
+              "
+            ></div>
+            <div
+              style="
+                height: 16px;
+                background: var(--bg-gray);
+                border-radius: 4px;
+                width: 60%;
+                animation: pulse 1.5s infinite;
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <style>
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.5;
+        }
+      }
+    </style>
+
+    <!-- Simulate loading then redirect -->
+    <script>
+      setTimeout(() => {
+        window.location.href = "home.html";
+      }, 2000);
+    </script>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item active">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+  </body>
+</html>

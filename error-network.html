@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Network Error - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <a href="home.html" class="header-back">←</a>
+      <div class="header-title">Test Drive</div>
+      <div style="width: 24px"></div>
+    </div>
+
+    <div class="container">
+      <!-- Error State -->
+      <div class="empty-state">
+        <div class="empty-icon" style="color: var(--danger-color)">📡</div>
+        <div class="empty-title">Network Error</div>
+        <p class="empty-text">
+          Oops! Unable to connect to the server.<br />
+          Please check your internet connection and try again.
+        </p>
+        <button
+          class="btn btn-primary btn-small"
+          onclick="window.location.reload()"
+        >
+          🔄 Retry
+        </button>
+        <button
+          class="btn btn-outline btn-small mt-8"
+          onclick="window.history.back()"
+        >
+          Go Back
+        </button>
+      </div>
+
+      <!-- Troubleshooting Tips -->
+      <div class="card" style="margin-top: 32px">
+        <h3 style="margin-bottom: 16px; font-size: 16px">
+          💡 Troubleshooting Tips
+        </h3>
+        <ul
+          style="
+            list-style: none;
+            padding: 0;
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.8;
+          "
+        >
+          <li style="margin-bottom: 8px">
+            • Check your WiFi or mobile data connection
+          </li>
+          <li style="margin-bottom: 8px">• Turn airplane mode off</li>
+          <li style="margin-bottom: 8px">• Restart the app</li>
+          <li>• Contact support if the problem persists</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+  </body>
+</html>

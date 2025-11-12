@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Bookings - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-title">My Bookings</div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active" onclick="switchTab('upcoming')">
+        Upcoming
+      </button>
+      <button class="tab" onclick="switchTab('past')">Past</button>
+    </div>
+
+    <!-- Upcoming Bookings -->
+    <div id="upcoming" class="tab-content active">
+      <div class="container">
+        <!-- Pending Booking -->
+        <div class="booking-card">
+          <div class="booking-header">
+            <div class="booking-car">
+              <div class="booking-img">🚗</div>
+              <div class="booking-info">
+                <h4>Toyota Corolla 2020</h4>
+                <p class="booking-time">Nov 15, 2025 • 9:00 AM</p>
+              </div>
+            </div>
+            <span class="badge badge-pending">Pending</span>
+          </div>
+          <div
+            style="
+              margin-top: 12px;
+              padding-top: 12px;
+              border-top: 1px solid var(--border-color);
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 8px;
+              "
+            >
+              <span class="text-secondary" style="font-size: 14px">Owner:</span>
+              <span style="font-weight: 600; font-size: 14px">Ahmed Khan</span>
+            </div>
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Amount:</span
+              >
+              <span
+                style="
+                  font-weight: 700;
+                  color: var(--primary-color);
+                  font-size: 16px;
+                "
+                >$25</span
+              >
+            </div>
+          </div>
+          <div class="booking-actions">
+            <button class="btn btn-outline btn-small">View Details</button>
+            <button class="btn btn-danger btn-small">Cancel</button>
+          </div>
+        </div>
+
+        <!-- Approved Booking -->
+        <div class="booking-card">
+          <div class="booking-header">
+            <div class="booking-car">
+              <div class="booking-img">🏎️</div>
+              <div class="booking-info">
+                <h4>BMW 3 Series 2022</h4>
+                <p class="booking-time">Nov 20, 2025 • 2:00 PM</p>
+              </div>
+            </div>
+            <span class="badge badge-approved">Approved</span>
+          </div>
+          <div
+            style="
+              margin-top: 12px;
+              padding-top: 12px;
+              border-top: 1px solid var(--border-color);
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 8px;
+              "
+            >
+              <span class="text-secondary" style="font-size: 14px">Owner:</span>
+              <span style="font-weight: 600; font-size: 14px">Sarah Ahmed</span>
+            </div>
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Amount:</span
+              >
+              <span
+                style="
+                  font-weight: 700;
+                  color: var(--primary-color);
+                  font-size: 16px;
+                "
+                >$100</span
+              >
+            </div>
+          </div>
+          <div class="booking-actions">
+            <button class="btn btn-primary btn-small">Get Directions</button>
+            <button class="btn btn-secondary btn-small">💬 Contact</button>
+          </div>
+        </div>
+
+        <!-- Another Approved Booking -->
+        <div class="booking-card">
+          <div class="booking-header">
+            <div class="booking-car">
+              <div class="booking-img">🚙</div>
+              <div class="booking-info">
+                <h4>Mazda CX-5 2021</h4>
+                <p class="booking-time">Nov 22, 2025 • 10:00 AM</p>
+              </div>
+            </div>
+            <span class="badge badge-approved">Approved</span>
+          </div>
+          <div
+            style="
+              margin-top: 12px;
+              padding-top: 12px;
+              border-top: 1px solid var(--border-color);
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 8px;
+              "
+            >
+              <span class="text-secondary" style="font-size: 14px">Owner:</span>
+              <span style="font-weight: 600; font-size: 14px"
+                >Mohammed Ali</span
+              >
+            </div>
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Amount:</span
+              >
+              <span
+                style="
+                  font-weight: 700;
+                  color: var(--primary-color);
+                  font-size: 16px;
+                "
+                >$70</span
+              >
+            </div>
+          </div>
+          <div class="booking-actions">
+            <button class="btn btn-primary btn-small">Get Directions</button>
+            <button class="btn btn-secondary btn-small">💬 Contact</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Past Bookings -->
+    <div id="past" class="tab-content">
+      <div class="container">
+        <!-- Completed Booking -->
+        <div class="booking-card">
+          <div class="booking-header">
+            <div class="booking-car">
+              <div class="booking-img">🚗</div>
+              <div class="booking-info">
+                <h4>Honda Civic 2021</h4>
+                <p class="booking-time">Nov 5, 2025 • 3:00 PM</p>
+              </div>
+            </div>
+            <span class="badge badge-completed">Completed</span>
+          </div>
+          <div
+            style="
+              margin-top: 12px;
+              padding-top: 12px;
+              border-top: 1px solid var(--border-color);
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 8px;
+              "
+            >
+              <span class="text-secondary" style="font-size: 14px">Owner:</span>
+              <span style="font-weight: 600; font-size: 14px">John Smith</span>
+            </div>
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Amount Paid:</span
+              >
+              <span
+                style="
+                  font-weight: 700;
+                  color: var(--secondary-color);
+                  font-size: 16px;
+                "
+                >$60</span
+              >
+            </div>
+          </div>
+          <div class="booking-actions">
+            <button class="btn btn-primary btn-small">⭐ Rate & Review</button>
+            <button class="btn btn-outline btn-small">Book Again</button>
+          </div>
+        </div>
+
+        <!-- Declined Booking -->
+        <div class="booking-card">
+          <div class="booking-header">
+            <div class="booking-car">
+              <div class="booking-img">🚙</div>
+              <div class="booking-info">
+                <h4>Nissan Altima 2019</h4>
+                <p class="booking-time">Nov 1, 2025 • 11:00 AM</p>
+              </div>
+            </div>
+            <span class="badge badge-declined">Declined</span>
+          </div>
+          <div
+            style="
+              margin-top: 12px;
+              padding-top: 12px;
+              border-top: 1px solid var(--border-color);
+            "
+          >
+            <div style="display: flex; justify-content: space-between">
+              <span class="text-secondary" style="font-size: 14px"
+                >Reason:</span
+              >
+              <span style="font-size: 14px"
+                >Car not available on selected date</span
+              >
+            </div>
+          </div>
+          <div class="booking-actions">
+            <button class="btn btn-outline btn-small">
+              Book Different Date
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item active">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+
+    <script>
+      function switchTab(tabName) {
+        // Hide all tab contents
+        document.querySelectorAll(".tab-content").forEach((content) => {
+          content.classList.remove("active");
+        });
+
+        // Remove active class from all tabs
+        document.querySelectorAll(".tab").forEach((tab) => {
+          tab.classList.remove("active");
+        });
+
+        // Show selected tab content
+        document.getElementById(tabName).classList.add("active");
+
+        // Add active class to clicked tab
+        event.target.classList.add("active");
+      }
+    </script>
+  </body>
+</html>

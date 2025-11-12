@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Test Drive - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <a href="car-details.html" class="header-back">←</a>
+      <div class="header-title">Book Test Drive</div>
+      <div style="width: 24px"></div>
+    </div>
+
+    <div class="container">
+      <!-- Car Summary -->
+      <div class="summary-card">
+        <div class="summary-title">Selected Car</div>
+        <div class="summary-car">
+          <div class="summary-img">🚗</div>
+          <div class="summary-details">
+            <h3>Toyota Corolla 2020</h3>
+            <p>$50 per test drive (~15 min)</p>
+          </div>
+        </div>
+      </div>
+
+      <form>
+        <!-- Date Picker -->
+        <div class="form-group">
+          <label class="form-label">📅 Select Date</label>
+          <input type="date" class="form-input" value="2025-11-15" />
+          <p class="form-hint">Choose a date to see available time slots</p>
+        </div>
+
+        <!-- Available Locations -->
+        <div class="form-group">
+          <label class="form-label">� Available Locations</label>
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <label
+              class="availability-slot-card"
+              style="cursor: pointer; margin: 0"
+            >
+              <div style="display: flex; align-items: center; gap: 12px">
+                <input
+                  type="radio"
+                  name="location"
+                  value="marina"
+                  checked
+                  style="width: 20px; height: 20px"
+                />
+                <div style="flex: 1">
+                  <div style="font-weight: 600; margin-bottom: 4px">
+                    Dubai Marina
+                  </div>
+                  <div style="color: var(--text-secondary); font-size: 14px">
+                    Friday: 9:00 AM - 5:00 PM
+                  </div>
+                </div>
+              </div>
+            </label>
+            <label
+              class="availability-slot-card"
+              style="cursor: pointer; margin: 0"
+            >
+              <div style="display: flex; align-items: center; gap: 12px">
+                <input
+                  type="radio"
+                  name="location"
+                  value="downtown"
+                  style="width: 20px; height: 20px"
+                />
+                <div style="flex: 1">
+                  <div style="font-weight: 600; margin-bottom: 4px">
+                    Downtown Dubai
+                  </div>
+                  <div style="color: var(--text-secondary); font-size: 14px">
+                    Friday: 10:00 AM - 6:00 PM
+                  </div>
+                </div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Time Slot Selection -->
+        <div class="form-group">
+          <label class="form-label">🕐 Select Time Slot</label>
+          <p class="form-hint" style="margin-top: -8px; margin-bottom: 12px">
+            Available slots for Nov 15, 2025 (Friday) at Dubai Marina
+          </p>
+          <div class="time-slot-grid">
+            <div class="time-slot selected">
+              <div style="font-weight: 600">9:00 AM</div>
+              <div style="font-size: 12px; margin-top: 4px">Available</div>
+            </div>
+            <div class="time-slot">
+              <div style="font-weight: 600">10:00 AM</div>
+              <div style="font-size: 12px; margin-top: 4px">Available</div>
+            </div>
+            <div class="time-slot">
+              <div style="font-weight: 600">11:00 AM</div>
+              <div style="font-size: 12px; margin-top: 4px">Available</div>
+            </div>
+            <div class="time-slot disabled">
+              <div style="font-weight: 600">12:00 PM</div>
+              <div style="font-size: 12px; margin-top: 4px">Booked</div>
+            </div>
+            <div class="time-slot">
+              <div style="font-weight: 600">2:00 PM</div>
+              <div style="font-size: 12px; margin-top: 4px">Available</div>
+            </div>
+            <div class="time-slot">
+              <div style="font-weight: 600">3:00 PM</div>
+              <div style="font-size: 12px; margin-top: 4px">Available</div>
+            </div>
+            <div class="time-slot">
+              <div style="font-weight: 600">4:00 PM</div>
+              <div style="font-size: 12px; margin-top: 4px">Available</div>
+            </div>
+            <div class="time-slot disabled">
+              <div style="font-weight: 600">5:00 PM</div>
+              <div style="font-size: 12px; margin-top: 4px">Booked</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Notes -->
+        <div class="form-group">
+          <label class="form-label">📝 Additional Notes (Optional)</label>
+          <textarea
+            class="form-textarea"
+            placeholder="Any special requirements or questions for the owner..."
+          ></textarea>
+        </div>
+
+        <!-- Booking Summary -->
+        <div class="card" style="background: var(--bg-gray)">
+          <h3 style="margin-bottom: 12px; font-size: 16px">Booking Summary</h3>
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-bottom: 8px;
+            "
+          >
+            <span class="text-secondary">Date:</span>
+            <span class="font-semibold">Nov 15, 2025 (Friday)</span>
+          </div>
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-bottom: 8px;
+            "
+          >
+            <span class="text-secondary">Time:</span>
+            <span class="font-semibold">9:00 AM</span>
+          </div>
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-bottom: 8px;
+            "
+          >
+            <span class="text-secondary">Location:</span>
+            <span class="font-semibold">Dubai Marina</span>
+          </div>
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-bottom: 8px;
+            "
+          >
+            <span class="text-secondary">Duration:</span>
+            <span class="font-semibold">~15 minutes</span>
+          </div>
+          <div
+            style="
+              border-top: 1px solid var(--border-color);
+              margin: 12px 0;
+              padding-top: 12px;
+            "
+          ></div>
+          <div style="display: flex; justify-content: space-between">
+            <span class="font-semibold">Total:</span>
+            <span
+              class="font-bold"
+              style="font-size: 20px; color: var(--primary-color)"
+              >$50</span
+            >
+          </div>
+        </div>
+
+        <a href="booking-confirmation.html" class="btn btn-primary mt-24"
+          >Confirm Booking</a
+        >
+      </form>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+  </body>
+</html>

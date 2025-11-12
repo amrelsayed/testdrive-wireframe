@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-title">Profile</div>
+      <a href="#" class="header-action">Edit</a>
+    </div>
+
+    <div class="container-full">
+      <!-- Profile Header -->
+      <div class="profile-header">
+        <div class="profile-avatar">JD</div>
+        <div class="profile-name">John Doe</div>
+        <div class="profile-email">john.doe@example.com</div>
+        <div class="profile-email" style="margin-bottom: 12px">
+          +971 50 123 4567
+        </div>
+        <span class="profile-role">👤 Buyer & Owner</span>
+      </div>
+
+      <div class="container">
+        <!-- Account Stats -->
+        <div class="card" style="margin-bottom: 16px">
+          <h3 style="margin-bottom: 16px; font-size: 16px">📊 Quick Stats</h3>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr 1fr;
+              gap: 16px;
+              text-align: center;
+            "
+          >
+            <div>
+              <div
+                style="
+                  font-size: 24px;
+                  font-weight: 700;
+                  color: var(--primary-color);
+                "
+              >
+                8
+              </div>
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--text-secondary);
+                  margin-top: 4px;
+                "
+              >
+                Test Drives
+              </div>
+            </div>
+            <div>
+              <div
+                style="
+                  font-size: 24px;
+                  font-weight: 700;
+                  color: var(--secondary-color);
+                "
+              >
+                3
+              </div>
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--text-secondary);
+                  margin-top: 4px;
+                "
+              >
+                Cars Listed
+              </div>
+            </div>
+            <div>
+              <div
+                style="
+                  font-size: 24px;
+                  font-weight: 700;
+                  color: var(--warning-color);
+                "
+              >
+                4.9⭐
+              </div>
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--text-secondary);
+                  margin-top: 4px;
+                "
+              >
+                Rating
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Section: Account -->
+        <h3
+          style="
+            margin: 24px 0 12px 0;
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            font-weight: 600;
+          "
+        >
+          Account
+        </h3>
+        <div class="menu-list">
+          <a href="#" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">👤</span>
+              <span>Edit Profile</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a href="#" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">🔔</span>
+              <span>Notifications</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a href="#" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">💳</span>
+              <span>Payment Methods</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a href="#" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">🏆</span>
+              <span>Reviews & Ratings</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+        </div>
+
+        <!-- Menu Section: Car Owner -->
+        <h3
+          style="
+            margin: 24px 0 12px 0;
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            font-weight: 600;
+          "
+        >
+          Car Owner
+        </h3>
+        <div class="menu-list">
+          <a href="my-cars.html" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">🚗</span>
+              <span>My Cars</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a href="booking-requests.html" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">📋</span>
+              <span>Booking Requests</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 8px">
+              <span class="badge badge-pending" style="font-size: 11px"
+                >3 New</span
+              >
+              <span class="menu-arrow">›</span>
+            </div>
+          </a>
+          <a href="#" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">💰</span>
+              <span>Earnings</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a href="add-car.html" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">➕</span>
+              <span>Add New Car</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+        </div>
+
+        <!-- Menu Section: General -->
+        <h3
+          style="
+            margin: 24px 0 12px 0;
+            font-size: 14px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            font-weight: 600;
+          "
+        >
+          General
+        </h3>
+        <div class="menu-list">
+          <a href="settings.html" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">⚙️</span>
+              <span>Settings</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a href="#" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">❓</span>
+              <span>Help & Support</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a href="#" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">📄</span>
+              <span>Terms & Privacy</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a href="#" class="menu-item">
+            <div class="menu-item-left">
+              <span class="menu-icon">ℹ️</span>
+              <span>About</span>
+            </div>
+            <span class="menu-arrow">›</span>
+          </a>
+        </div>
+
+        <!-- Logout Button -->
+        <a
+          href="splash.html"
+          class="btn btn-danger"
+          style="margin-top: 32px; margin-bottom: 24px"
+        >
+          🚪 Logout
+        </a>
+
+        <!-- App Version -->
+        <p
+          class="text-center text-secondary"
+          style="font-size: 12px; margin-bottom: 32px"
+        >
+          Version 1.0.0
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item active">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+  </body>
+</html>

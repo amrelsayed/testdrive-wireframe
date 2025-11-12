@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Car - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <a href="my-cars.html" class="header-back">←</a>
+      <div class="header-title">Add New Car</div>
+      <div style="width: 24px"></div>
+    </div>
+
+    <div class="container">
+      <form>
+        <!-- Photo Upload -->
+        <div class="form-group">
+          <label class="form-label">📸 Car Photos (3-5 photos)</label>
+          <div class="photo-upload-grid">
+            <div class="photo-upload-box">
+              <div>📷</div>
+              <div class="photo-upload-text">Add Photo</div>
+            </div>
+            <div class="photo-upload-box">
+              <div>➕</div>
+            </div>
+            <div class="photo-upload-box">
+              <div>➕</div>
+            </div>
+            <div class="photo-upload-box">
+              <div>➕</div>
+            </div>
+            <div class="photo-upload-box">
+              <div>➕</div>
+            </div>
+          </div>
+          <p class="form-hint">
+            Upload clear photos of exterior, interior, and engine
+          </p>
+        </div>
+
+        <!-- Car Make -->
+        <div class="form-group">
+          <label class="form-label">Car Make</label>
+          <select class="form-select">
+            <option value="">Select make</option>
+            <option>Toyota</option>
+            <option>Honda</option>
+            <option>BMW</option>
+            <option>Mercedes-Benz</option>
+            <option>Nissan</option>
+            <option>Mazda</option>
+            <option>Ford</option>
+            <option>Chevrolet</option>
+            <option>Hyundai</option>
+            <option>Kia</option>
+          </select>
+        </div>
+
+        <!-- Car Model -->
+        <div class="form-group">
+          <label class="form-label">Car Model</label>
+          <input
+            type="text"
+            class="form-input"
+            placeholder="e.g., Corolla, Civic, 3 Series"
+          />
+        </div>
+
+        <!-- Year -->
+        <div class="form-group">
+          <label class="form-label">Year</label>
+          <select class="form-select">
+            <option value="">Select year</option>
+            <option>2024</option>
+            <option>2023</option>
+            <option>2022</option>
+            <option>2021</option>
+            <option>2020</option>
+            <option>2019</option>
+            <option>2018</option>
+            <option>2017</option>
+            <option>2016</option>
+            <option>2015</option>
+          </select>
+        </div>
+
+        <!-- Color -->
+        <div class="form-group">
+          <label class="form-label">Color</label>
+          <input
+            type="text"
+            class="form-input"
+            placeholder="e.g., White, Black, Silver"
+          />
+        </div>
+
+        <!-- Transmission -->
+        <div class="form-group">
+          <label class="form-label">Transmission</label>
+          <div class="radio-group" style="flex-direction: row">
+            <label class="radio-option" style="flex: 1">
+              <input
+                type="radio"
+                name="transmission"
+                value="automatic"
+                checked
+              />
+              <span>Automatic</span>
+            </label>
+            <label class="radio-option" style="flex: 1">
+              <input type="radio" name="transmission" value="manual" />
+              <span>Manual</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Fuel Type -->
+        <div class="form-group">
+          <label class="form-label">Fuel Type</label>
+          <select class="form-select">
+            <option>Gasoline</option>
+            <option>Diesel</option>
+            <option>Electric</option>
+            <option>Hybrid</option>
+          </select>
+        </div>
+
+        <!-- Engine Size -->
+        <div class="form-group">
+          <label class="form-label">Engine Size</label>
+          <input
+            type="text"
+            class="form-input"
+            placeholder="e.g., 1.8L, 2.0L"
+          />
+        </div>
+
+        <!-- Location -->
+        <div class="form-group">
+          <label class="form-label">📍 Location</label>
+          <select class="form-select">
+            <option value="">Select city/area</option>
+            <option>Dubai Marina</option>
+            <option>Downtown Dubai</option>
+            <option>Business Bay</option>
+            <option>JLT</option>
+            <option>Dubai Hills</option>
+            <option>JBR</option>
+            <option>Deira</option>
+            <option>Bur Dubai</option>
+          </select>
+          <p class="form-hint">Select the pickup location for test drives</p>
+        </div>
+
+        <!-- Price -->
+        <div class="form-group">
+          <label class="form-label">💰 Test Drive Price (USD)</label>
+          <input type="number" class="form-input" placeholder="e.g., 50" />
+          <p class="form-hint">
+            Fixed price for ~15 minute test drive. Recommended: $30-$100
+          </p>
+        </div>
+
+        <!-- Description -->
+        <div class="form-group">
+          <label class="form-label">Description</label>
+          <textarea
+            class="form-textarea"
+            placeholder="Describe your car's condition, features, and any special notes..."
+          ></textarea>
+          <p class="form-hint">
+            Include details about the car's condition and features
+          </p>
+        </div>
+
+        <!-- Availability Slots Section -->
+        <div class="form-group">
+          <label class="form-label">⏰ Availability Slots</label>
+          <p class="form-hint" style="margin-top: -8px; margin-bottom: 12px">
+            Set when and where buyers can test drive this car
+          </p>
+
+          <!-- Existing Slots -->
+          <div class="availability-slots">
+            <!-- Slot 1 -->
+            <div class="availability-slot-card">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: start;
+                "
+              >
+                <div>
+                  <div style="font-weight: 600; margin-bottom: 4px">
+                    Monday - Friday
+                  </div>
+                  <div style="color: var(--text-secondary); font-size: 14px">
+                    9:00 AM - 5:00 PM
+                  </div>
+                  <div
+                    style="
+                      color: var(--text-secondary);
+                      font-size: 14px;
+                      margin-top: 4px;
+                    "
+                  >
+                    📍 Dubai Marina
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  style="
+                    background: none;
+                    border: none;
+                    cursor: pointer;
+                    font-size: 20px;
+                    color: var(--text-secondary);
+                  "
+                >
+                  ×
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add New Slot Button -->
+          <button
+            type="button"
+            class="btn btn-outline mt-12"
+            onclick="document.getElementById('slotForm').style.display='block'"
+          >
+            + Add Availability Slot
+          </button>
+
+          <!-- Add Slot Form (Hidden by default) -->
+          <div
+            id="slotForm"
+            style="
+              display: none;
+              margin-top: 16px;
+              padding: 16px;
+              background: var(--bg-gray);
+              border-radius: 12px;
+            "
+          >
+            <div style="font-weight: 600; margin-bottom: 12px">
+              New Availability Slot
+            </div>
+
+            <!-- Day of Week -->
+            <div class="form-group" style="margin-bottom: 12px">
+              <label class="form-label" style="font-size: 14px"
+                >Day of Week</label
+              >
+              <select class="form-select">
+                <option value="">Select day</option>
+                <option value="0">Sunday</option>
+                <option value="1">Monday</option>
+                <option value="2">Tuesday</option>
+                <option value="3">Wednesday</option>
+                <option value="4">Thursday</option>
+                <option value="5">Friday</option>
+                <option value="6">Saturday</option>
+              </select>
+            </div>
+
+            <!-- Time Range -->
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+                margin-bottom: 12px;
+              "
+            >
+              <div class="form-group" style="margin: 0">
+                <label class="form-label" style="font-size: 14px"
+                  >Start Time</label
+                >
+                <input type="time" class="form-input" value="09:00" />
+              </div>
+              <div class="form-group" style="margin: 0">
+                <label class="form-label" style="font-size: 14px"
+                  >End Time</label
+                >
+                <input type="time" class="form-input" value="17:00" />
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="form-group" style="margin-bottom: 12px">
+              <label class="form-label" style="font-size: 14px"
+                >Pickup Location</label
+              >
+              <input
+                type="text"
+                class="form-input"
+                placeholder="e.g., Dubai Marina, JBR Beach"
+              />
+            </div>
+
+            <!-- Buttons -->
+            <div style="display: flex; gap: 8px">
+              <button
+                type="button"
+                class="btn btn-primary"
+                style="flex: 1; padding: 10px"
+                onclick="document.getElementById('slotForm').style.display='none'"
+              >
+                Add Slot
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline"
+                style="flex: 1; padding: 10px"
+                onclick="document.getElementById('slotForm').style.display='none'"
+              >
+                Cancel
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <a href="my-cars.html" class="btn btn-primary mt-24">Publish Listing</a>
+        <button type="button" class="btn btn-outline mt-8">
+          Save as Draft
+        </button>
+      </form>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item active">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+  </body>
+</html>

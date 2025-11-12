@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings - Test Drive</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <a href="profile.html" class="header-back">←</a>
+      <div class="header-title">Settings</div>
+      <div style="width: 24px"></div>
+    </div>
+
+    <div class="container">
+      <!-- Notifications -->
+      <h3
+        style="
+          margin: 24px 0 12px 0;
+          font-size: 14px;
+          color: var(--text-secondary);
+          text-transform: uppercase;
+          font-weight: 600;
+        "
+      >
+        Notifications
+      </h3>
+      <div class="card">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-color);
+          "
+        >
+          <div>
+            <div style="font-weight: 600; margin-bottom: 4px">
+              Push Notifications
+            </div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              Receive push notifications for bookings
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span
+              style="
+                width: 50px;
+                height: 28px;
+                background: var(--secondary-color);
+                border-radius: 14px;
+                display: inline-block;
+                position: relative;
+                cursor: pointer;
+              "
+            >
+              <span
+                style="
+                  position: absolute;
+                  width: 24px;
+                  height: 24px;
+                  background: white;
+                  border-radius: 50%;
+                  top: 2px;
+                  right: 2px;
+                  transition: 0.3s;
+                "
+              ></span>
+            </span>
+          </label>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-color);
+          "
+        >
+          <div>
+            <div style="font-weight: 600; margin-bottom: 4px">
+              Email Notifications
+            </div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              Receive email updates
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span
+              style="
+                width: 50px;
+                height: 28px;
+                background: var(--secondary-color);
+                border-radius: 14px;
+                display: inline-block;
+                position: relative;
+                cursor: pointer;
+              "
+            >
+              <span
+                style="
+                  position: absolute;
+                  width: 24px;
+                  height: 24px;
+                  background: white;
+                  border-radius: 50%;
+                  top: 2px;
+                  right: 2px;
+                  transition: 0.3s;
+                "
+              ></span>
+            </span>
+          </label>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-color);
+          "
+        >
+          <div>
+            <div style="font-weight: 600; margin-bottom: 4px">
+              SMS Notifications
+            </div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              Get SMS for important updates
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" />
+            <span
+              style="
+                width: 50px;
+                height: 28px;
+                background: var(--border-color);
+                border-radius: 14px;
+                display: inline-block;
+                position: relative;
+                cursor: pointer;
+              "
+            >
+              <span
+                style="
+                  position: absolute;
+                  width: 24px;
+                  height: 24px;
+                  background: white;
+                  border-radius: 50%;
+                  top: 2px;
+                  left: 2px;
+                  transition: 0.3s;
+                "
+              ></span>
+            </span>
+          </label>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <div>
+            <div style="font-weight: 600; margin-bottom: 4px">
+              Promotional Offers
+            </div>
+            <div style="font-size: 13px; color: var(--text-secondary)">
+              Receive special offers and discounts
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span
+              style="
+                width: 50px;
+                height: 28px;
+                background: var(--secondary-color);
+                border-radius: 14px;
+                display: inline-block;
+                position: relative;
+                cursor: pointer;
+              "
+            >
+              <span
+                style="
+                  position: absolute;
+                  width: 24px;
+                  height: 24px;
+                  background: white;
+                  border-radius: 50%;
+                  top: 2px;
+                  right: 2px;
+                  transition: 0.3s;
+                "
+              ></span>
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Preferences -->
+      <h3
+        style="
+          margin: 24px 0 12px 0;
+          font-size: 14px;
+          color: var(--text-secondary);
+          text-transform: uppercase;
+          font-weight: 600;
+        "
+      >
+        Preferences
+      </h3>
+      <div class="menu-list">
+        <div class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">🌐</span>
+            <span>Language</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px">
+            <span style="color: var(--text-secondary); font-size: 14px"
+              >English</span
+            >
+            <span class="menu-arrow">›</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">💱</span>
+            <span>Currency</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px">
+            <span style="color: var(--text-secondary); font-size: 14px"
+              >USD ($)</span
+            >
+            <span class="menu-arrow">›</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">🌙</span>
+            <span>Dark Mode</span>
+          </div>
+          <label class="switch">
+            <input type="checkbox" />
+            <span
+              style="
+                width: 50px;
+                height: 28px;
+                background: var(--border-color);
+                border-radius: 14px;
+                display: inline-block;
+                position: relative;
+                cursor: pointer;
+              "
+            >
+              <span
+                style="
+                  position: absolute;
+                  width: 24px;
+                  height: 24px;
+                  background: white;
+                  border-radius: 50%;
+                  top: 2px;
+                  left: 2px;
+                  transition: 0.3s;
+                "
+              ></span>
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Privacy & Security -->
+      <h3
+        style="
+          margin: 24px 0 12px 0;
+          font-size: 14px;
+          color: var(--text-secondary);
+          text-transform: uppercase;
+          font-weight: 600;
+        "
+      >
+        Privacy & Security
+      </h3>
+      <div class="menu-list">
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">🔒</span>
+            <span>Change Password</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+        <div class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">📱</span>
+            <span>Two-Factor Authentication</span>
+          </div>
+          <label class="switch">
+            <input type="checkbox" />
+            <span
+              style="
+                width: 50px;
+                height: 28px;
+                background: var(--border-color);
+                border-radius: 14px;
+                display: inline-block;
+                position: relative;
+                cursor: pointer;
+              "
+            >
+              <span
+                style="
+                  position: absolute;
+                  width: 24px;
+                  height: 24px;
+                  background: white;
+                  border-radius: 50%;
+                  top: 2px;
+                  left: 2px;
+                  transition: 0.3s;
+                "
+              ></span>
+            </span>
+          </label>
+        </div>
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">👁️</span>
+            <span>Privacy Settings</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">🚫</span>
+            <span>Blocked Users</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+      </div>
+
+      <!-- Data & Storage -->
+      <h3
+        style="
+          margin: 24px 0 12px 0;
+          font-size: 14px;
+          color: var(--text-secondary);
+          text-transform: uppercase;
+          font-weight: 600;
+        "
+      >
+        Data & Storage
+      </h3>
+      <div class="menu-list">
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">💾</span>
+            <span>Download My Data</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">🗑️</span>
+            <span>Clear Cache</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px">
+            <span style="color: var(--text-secondary); font-size: 14px"
+              >45 MB</span
+            >
+            <span class="menu-arrow">›</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Legal -->
+      <h3
+        style="
+          margin: 24px 0 12px 0;
+          font-size: 14px;
+          color: var(--text-secondary);
+          text-transform: uppercase;
+          font-weight: 600;
+        "
+      >
+        Legal
+      </h3>
+      <div class="menu-list">
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">📄</span>
+            <span>Terms of Service</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">🔐</span>
+            <span>Privacy Policy</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">⚖️</span>
+            <span>Licenses</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+      </div>
+
+      <!-- Support -->
+      <h3
+        style="
+          margin: 24px 0 12px 0;
+          font-size: 14px;
+          color: var(--text-secondary);
+          text-transform: uppercase;
+          font-weight: 600;
+        "
+      >
+        Support
+      </h3>
+      <div class="menu-list">
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">💬</span>
+            <span>Contact Support</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">❓</span>
+            <span>FAQs</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">⭐</span>
+            <span>Rate App</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">📣</span>
+            <span>Send Feedback</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+      </div>
+
+      <!-- Danger Zone -->
+      <h3
+        style="
+          margin: 24px 0 12px 0;
+          font-size: 14px;
+          color: var(--danger-color);
+          text-transform: uppercase;
+          font-weight: 600;
+        "
+      >
+        Danger Zone
+      </h3>
+      <div class="menu-list">
+        <a href="#" class="menu-item">
+          <div class="menu-item-left">
+            <span class="menu-icon">⚠️</span>
+            <span style="color: var(--danger-color)">Delete Account</span>
+          </div>
+          <span class="menu-arrow">›</span>
+        </a>
+      </div>
+
+      <div style="height: 40px"></div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item">
+        <div class="nav-icon">🏠</div>
+        <div>Home</div>
+      </a>
+      <a href="my-bookings.html" class="nav-item">
+        <div class="nav-icon">📅</div>
+        <div>Bookings</div>
+      </a>
+      <a href="my-cars.html" class="nav-item">
+        <div class="nav-icon">🚗</div>
+        <div>My Cars</div>
+      </a>
+      <a href="profile.html" class="nav-item active">
+        <div class="nav-icon">👤</div>
+        <div>Profile</div>
+      </a>
+    </nav>
+  </body>
+</html>
